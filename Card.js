@@ -1,0 +1,18 @@
+document.getElementById("aa1").innerHTML = "DUA TECH";
+document.getElementById("aa2").innerHTML = "DIGITAL SOLUTION";
+document.getElementById("img1").innerHTML = '<img src="/assignments/Images/dawei.png" alt="">';
+document.getElementById("bb").innerHTML = "FRIQUE DACLA";
+document.getElementById("bb1").innerHTML = "WEB DESIGNER";
+document.getElementById("p1").innerHTML = "ID NO:";
+document.getElementById("p2").innerHTML = "MOBILE:";
+document.getElementById("p3").innerHTML = "EMAIL:";
+document.getElementById("p4").innerHTML = "BLOOD GROUP:";
+document.getElementById("p5").innerHTML = "ADDRESS:";
+document.getElementById("p6").innerHTML = "WEBSITE:";
+document.getElementById("p11").innerHTML = "111222345";
+document.getElementById("p12").innerHTML = "00 00 00 00 0";
+document.getElementById("p13").innerHTML = "demo@email.com";
+document.getElementById("p14").innerHTML = "A+";
+document.getElementById("p15").innerHTML = "anywhere, anycity";
+document.getElementById("p16").innerHTML = "www.demoweb.com";
+document.getElementById("img2").innerHTML = '<img src="/assignments/Images/Bar Code.png" alt="">';
